@@ -1,6 +1,6 @@
-# SURVEPY
+# survepy
 
-SURVEPY automatically processes responses to paper surveys and questionnaires using color recognition.
+survepy automatically processes responses to paper surveys and questionnaires using color recognition.
 
 The idea arose when I had to manually enter over 20,000 questionnaire responses into an Excel spreadsheet.
 
